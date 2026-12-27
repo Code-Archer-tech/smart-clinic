@@ -1,0 +1,6 @@
+{
+  "name": "DeepOffDuty — Smart Clinic Management System",
+  "description": "Interactive clinic management system demonstration for Nexus Polyclinic featuring online OTP booking, reception desk, live token queue, waiting room TV display, doctor workspace, billing, refunds, multilingual rate cards, and printable A4 OPD prescriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
